@@ -168,6 +168,12 @@ NS_ASSUME_NONNULL_BEGIN
       * 107：内部问题或报错
  */
 - (void) lossTracker:(NSInteger) winPrice reason:(NSString *)reason;
+
+/**
+ 竞价胜出打点（sdk_period_tracker 的 win 阶段）
+ 只有宿主知道该广告是否最终胜出，需要在胜出时主动调用
+ */
+- (void) winTracker;
 @end
 
 NS_ASSUME_NONNULL_END

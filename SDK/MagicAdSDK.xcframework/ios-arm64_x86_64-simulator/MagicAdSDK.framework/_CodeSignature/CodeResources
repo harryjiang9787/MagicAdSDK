@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/MagicBannerAd.h</key>
 		<data>
-		9GAx+vFgoSiUDcgAA4vyM35nrtQ=
+		LpgzzA8YV4fs6uWKfIk6Ut+b29k=
 		</data>
 		<key>Headers/MagicBannerCustomExt.h</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Headers/MagicFeedAd.h</key>
 		<data>
-		q4xpJSc5w6u2mgkE4x2yZaO02es=
+		5qskLq+BaPmOPKWW1jtiyIGWod0=
 		</data>
 		<key>Headers/MagicFeedCustomExt.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Headers/MagicInterstitialAd.h</key>
 		<data>
-		v5x0/d2Hm4FR1N8wo9GTrQaKx30=
+		fBynNdb35UgtnvAajtBM3pK+dPU=
 		</data>
 		<key>Headers/MagicInterstitialCustomExt.h</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Headers/MagicRewardAd.h</key>
 		<data>
-		NqMXRJHkc8ur0UjnOKoK1Dm/CeE=
+		PHTSVKjxEAvciqIJrg5jWt4vS7M=
 		</data>
 		<key>Headers/MagicRewardCustomExt.h</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Headers/MagicSelfRenderFeedAd.h</key>
 		<data>
-		VxakaAJLOmgiFi+uls/nJqFlRNA=
+		JrV3lW7AeXImfTdEBY877yG1L1g=
 		</data>
 		<key>Headers/MagicSelfRenderFeedData.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Headers/MagicSplashAd.h</key>
 		<data>
-		7c031F5RzRJBxvqWNf8hd2dOaWw=
+		wWhYf1AVLfSX1UDLPN6JJmkDi+o=
 		</data>
 		<key>Headers/MagicSplashCustomExt.h</key>
 		<data>
@@ -146,11 +146,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			9GAx+vFgoSiUDcgAA4vyM35nrtQ=
+			LpgzzA8YV4fs6uWKfIk6Ut+b29k=
 			</data>
 			<key>hash2</key>
 			<data>
-			ajB1Kb9RpkbWuS/6bPzXxTh2yD7JuDadL2W5Qqs1kXM=
+			yKzgJCfC5wxXPrPuc5pvsySG0GnNclICfnKaaJqx7zw=
 			</data>
 		</dict>
 		<key>Headers/MagicBannerCustomExt.h</key>
@@ -168,11 +168,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			q4xpJSc5w6u2mgkE4x2yZaO02es=
+			5qskLq+BaPmOPKWW1jtiyIGWod0=
 			</data>
 			<key>hash2</key>
 			<data>
-			+03eaiGLVeEVAzzNMIxeWojlIFdQNZNbYMmR+d5WX7c=
+			Gk6ny8EJlNdasqtkKzk7LzPq03oAFzKhmgvQb6JAYFI=
 			</data>
 		</dict>
 		<key>Headers/MagicFeedCustomExt.h</key>
@@ -190,11 +190,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			v5x0/d2Hm4FR1N8wo9GTrQaKx30=
+			fBynNdb35UgtnvAajtBM3pK+dPU=
 			</data>
 			<key>hash2</key>
 			<data>
-			5TxigIb+jZaPFnPjHwOGq0lb9mB+YW2pZKC5dG3x1jE=
+			mKnrFQnHgm3z96agTVIVoGIJ/8XLRE7uQkETyiz2QIA=
 			</data>
 		</dict>
 		<key>Headers/MagicInterstitialCustomExt.h</key>
@@ -212,11 +212,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			NqMXRJHkc8ur0UjnOKoK1Dm/CeE=
+			PHTSVKjxEAvciqIJrg5jWt4vS7M=
 			</data>
 			<key>hash2</key>
 			<data>
-			Jol+T2YqW05yJjl8pLE9JhidkV8pCH54bA/Ys98q9xM=
+			tZKpXQ4wcnMH/nM24UQ3mKj9WjWTXvOpPEw3pK4aHXE=
 			</data>
 		</dict>
 		<key>Headers/MagicRewardCustomExt.h</key>
@@ -234,11 +234,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			VxakaAJLOmgiFi+uls/nJqFlRNA=
+			JrV3lW7AeXImfTdEBY877yG1L1g=
 			</data>
 			<key>hash2</key>
 			<data>
-			4LNHK3KBloZSlrjMZpRd2IXiCEJZ+CPX4HaT42Pmz+U=
+			zcL+y4S1stZZRgV3vxjzyhjDoEMzJchF4V4zthYK1YM=
 			</data>
 		</dict>
 		<key>Headers/MagicSelfRenderFeedData.h</key>
@@ -256,11 +256,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			7c031F5RzRJBxvqWNf8hd2dOaWw=
+			wWhYf1AVLfSX1UDLPN6JJmkDi+o=
 			</data>
 			<key>hash2</key>
 			<data>
-			7iAMmmsgvUVawzHndvhwb9i1evQNQG0rHF9bdLLoakk=
+			2cjgZPp07oSdMthiuDopH7awOuA4kW76ofdL+lPmqUg=
 			</data>
 		</dict>
 		<key>Headers/MagicSplashCustomExt.h</key>
